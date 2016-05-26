@@ -28,11 +28,11 @@ Workflow Dashboard 화면에서 Notification mailer를 선택한다.
 Workflow Notification Mailer를 선택하고 Edit 버튼을 누른다.
 
 다음과 같이 서버 정보를 입력한다.
-`> Outbound Email Account (SMTP)`
-`> Server Name: mailrelay.erp.dosco.com`
-`> Username/Password: 공란 (SMTP 서버가 계정이 필요한 경우에만 입력)`
-`> Inbound Email Account (IMAP)`
-`> Inbound Processing: Uncheck (IMAP을 이용한 Inbound 서비스를 이용하는 경우에만 Check)`
+> Outbound Email Account (SMTP)
+> Server Name: mailrelay.erp.dosco.com
+> Username/Password: 공란 (SMTP 서버가 계정이 필요한 경우에만 입력)
+> Inbound Email Account (IMAP)
+> Inbound Processing: Uncheck (IMAP을 이용한 Inbound 서비스를 이용하는 경우에만 Check)
 
 Apply
  
